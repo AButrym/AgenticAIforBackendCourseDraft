@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Backend Development with Agentic AI — прототип редизайну сторінки курсу</title>
+  <meta name="description" content="Неофіційний прототип редизайну сторінки курсу «Backend розробка з агентним ШІ» (SoftServe Академія): від AI-assisted coding до контрольованої доставки user story у reviewable Pull Request.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Backend Development with Agentic AI — прототип редизайну">
+  <meta property="og:description" content="Неофіційний прототип для внутрішнього рев'ю. Вихідний контент: SoftServe Академія.">
+  <meta property="og:locale" content="uk_UA">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+  <div class="notice" role="note">
+    <p>Unofficial redesign prototype prepared for internal review. Source content: SoftServe Academy.
+      <a href="https://career.softserveinc.com/uk-ua/technology/course/backend-development-with-agentic-ai" target="_blank" rel="noopener noreferrer">Офіційна сторінка курсу<span class="sr-only"> (відкриється в новій вкладці)</span></a></p>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Agentic Backend — на початок">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">Agentic Backend</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-label">Меню</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Основна навігація">
+        <ul>
+          <li><a href="#why">Чому</a></li>
+          <li><a href="#audience">Для кого</a></li>
+          <li><a href="#outcomes">Результати</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="#program">Програма</a></li>
+          <li><a href="#format">Формат</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn-primary btn-small" href="#register">Ціна і реєстрація</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Онлайн-курс · SoftServe Академія · AI</p>
+          <h1 id="hero-title">Backend Development <span class="accent">with Agentic AI</span></h1>
+          <p class="hero-sub">Від AI-assisted coding до контрольованої Agentic Story Delivery.</p>
+          <p class="hero-lead">Налаштуйте середовище, в якому coding agent працює в чітких межах, а результат можна швидко перевірити: user story → валідований, reviewable Pull Request з обов'язковим human approval.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#register">Ціна і реєстрація</a>
+            <a class="btn btn-ghost" href="#program">Переглянути програму</a>
+          </div>
+          <p class="hero-tools" aria-label="Ключові теми">
+            <span class="tag">Claude Code</span><span class="tag">skills</span><span class="tag">MCP</span><span class="tag">OpenAPI</span><span class="tag">test-first</span><span class="tag">AGENTS.md</span>
+          </p>
+        </div>
+
+        <aside class="facts-card" aria-label="Ключові параметри курсу">
+          <h2 class="facts-title">Коротко про курс</h2>
+          <dl class="facts">
+            <div><dt>Дати</dt><dd>13.01.2027 – 25.01.2027</dd></div>
+            <div><dt>Формат</dt><dd>6 live-сесій онлайн з ментором</dd></div>
+            <div><dt>Тривалість</dt><dd>5 × 2 год + 1 × 1 год <span class="muted-on-dark">(≈ 11 год)</span><!-- TODO(content-review): загальну тривалість обчислено, офіційно не зазначено --></dd></div>
+            <div><dt>Мова</dt><dd>Українська, матеріали англійською</dd></div>
+            <div><dt>Рівень</dt><dd>Trainee–Middle backend<!-- TODO(content-review): Trainee vs Junior --></dd></div>
+            <div><dt>Вартість</dt><dd>9 999 грн</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="section" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <p class="kicker">Чому цей курс</p>
+        <h2 id="why-title">Агент уміє багато. Питання — як залишитися в контролі.</h2>
+        <div class="two-col">
+          <div class="prose">
+            <p>Coding agent може вивчити репозиторій, запропонувати план, змінити кілька файлів, написати тести й запустити перевірки. Але що більша автономія, то складніше перевірити результат.</p>
+            <p>Тому запитання вже не «чи може AI згенерувати цей код?», а: <strong>який інженерний процес дозволяє агентові працювати в явно визначених межах, а людині — швидко й надійно перевірити результат?</strong></p>
+            <p>Курс не намагається зробити модель детермінованою. Він вчить будувати детерміновані межі та перевірки навколо неї.</p>
+          </div>
+          <ol class="story" aria-label="Хід думки курсу">
+            <li><span class="story-n">1</span><div><strong>Сьогодні</strong> Ви вже використовуєте ШІ для коду, тестів і пояснень.</div></li>
+            <li><span class="story-n">2</span><div><strong>Нова проблема</strong> Більша автономія агента дає більші й важчі для рев'ю помилки.</div></li>
+            <li><span class="story-n">3</span><div><strong>Ідея курсу</strong> Будувати межі й перевірки, а не очікувати ідеальної моделі.</div></li>
+            <li><span class="story-n">4</span><div><strong>Результат</strong> Реальна user story доходить до Pull Request через контрольований workflow.</div></li>
+          </ol>
+        </div>
+        <p class="callout"><strong>AI змінює workflow, а не інженерну відповідальність.</strong> Область задачі, архітектура, ризики, безпека та остаточне рішення залишаються за інженером.</p>
+      </div>
+    </section>
+
+    <!-- AUDIENCE -->
+    <section class="section section-alt" id="audience" aria-labelledby="audience-title">
+      <div class="container">
+        <p class="kicker">Для кого</p>
+        <h2 id="audience-title">Для backend-розробників, які вже користуються ШІ</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Цей курс для вас, якщо</h3>
+            <ul class="check-list">
+              <li>ви backend-розробник (Java / Python / C#) рівня Trainee–Middle<!-- TODO(content-review) --></li>
+              <li>вже використовуєте ChatGPT, Copilot, Claude або AI в IDE, але хочете систематизувати підхід</li>
+              <li>хочете перейти від «промптів» до роботи з готовими agentic-системами в процесі розробки</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Курс не про</h3>
+            <ul class="cross-list">
+              <li>створення LLM-агентів чи agent-платформ з нуля — ми працюємо з готовими агентними системами</li>
+              <li>основи програмування чи вступ «що таке AI»</li>
+              <li>лише prompt engineering</li>
+              <li>повністю автономну «фабрику софту» без участі інженера</li>
+            </ul>
+          </article>
+        </div>
+        <h3 class="sub-h" id="prereq">Prerequisites</h3>
+        <ul class="pill-list" aria-labelledby="prereq">
+          <li>Базові знання backend (REST API)</li>
+          <li>Досвід з Java, C# або Python backend-фреймворками</li>
+          <li>Розуміння SQL</li>
+          <li>Ноутбук з IDE</li>
+          <li>Доступ до Claude Code / ШІ-сервісів для частини завдань — <strong>не входить у вартість курсу</strong><!-- TODO(content-review): уточнити необхідний план підписки --></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- OUTCOMES -->
+    <section class="section" id="outcomes" aria-labelledby="outcomes-title">
+      <div class="container">
+        <p class="kicker">Результати</p>
+        <h2 id="outcomes-title">Що ви зможете робити після курсу</h2>
+        <ul class="outcomes">
+          <li><span class="ic" aria-hidden="true">✓</span>Пояснювати різницю між AI-assisted coding і контрольованою agentic story delivery</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Задавати агентові контекст, обмеження та Definition of Done</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Налаштовувати skills та конфігурацію агента під власні задачі</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Підключати інструменти до агента через MCP-сервери й діагностувати їх використання</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Працювати з вимогами, OpenAPI-специфікаціями та тестами перед генерацією (test-first)</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Контролювати якість: тестувати результат агента та розбирати його помилки</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Інтегрувати agentic workflow у власний робочий процес</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Зібрати й розуміти власну SDLC-обв'язку (harness), у якій агент доставляє user story до reviewable Pull Request</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORKFLOW -->
+    <section class="section section-dark" id="workflow" aria-labelledby="workflow-title">
+      <div class="container">
+        <p class="kicker kicker-light">Agentic workflow</p>
+        <h2 id="workflow-title">Спочатку harness, потім делегування</h2>
+        <p class="lead-light">Harness — контрольоване середовище навколо coding agent. Не вся автономія, а корисне делегування з явними межами й доказами.</p>
+
+        <ol class="flow" aria-label="Workflow доставки user story">
+          <li><span class="flow-t">User Story</span><span class="flow-d">+ acceptance criteria</span></li>
+          <li><span class="flow-t">Specification</span><span class="flow-d">OpenAPI / data contract</span></li>
+          <li><span class="flow-t">Plan</span><span class="flow-d">затверджений людиною</span></li>
+          <li><span class="flow-t">Tests</span><span class="flow-d">test-first</span></li>
+          <li><span class="flow-t">Implementation</span><span class="flow-d">agent у межах scope</span></li>
+          <li><span class="flow-t">Validation</span><span class="flow-d">детерміновані gates</span></li>
+          <li><span class="flow-t">Review</span><span class="flow-d">review agent як pre-filter</span></li>
+          <li class="flow-human"><span class="flow-t">Human approval</span><span class="flow-d">фінальний gate → Pull Request</span></li>
+        </ol>
+
+        <div class="grid-2 harness">
+          <figure class="layers">
+            <svg viewBox="0 0 360 300" role="img" aria-labelledby="layers-t layers-d">
+              <title id="layers-t">Шари harness навколо агента</title>
+              <desc id="layers-d">Вкладені шари від зовнішнього до внутрішнього: Human approval, Validation та review, Tools та MCP, Context та skills, Coding agent.</desc>
+              <rect x="6" y="6" width="348" height="288" rx="22" class="l1"/>
+              <rect x="40" y="46" width="280" height="228" rx="18" class="l2"/>
+              <rect x="74" y="86" width="212" height="168" rx="14" class="l3"/>
+              <rect x="108" y="126" width="144" height="108" rx="12" class="l4"/>
+              <rect x="136" y="170" width="88" height="46" rx="8" class="l5"/>
+              <text x="180" y="30" text-anchor="middle" class="t">Human approval</text>
+              <text x="180" y="72" text-anchor="middle" class="t">Validation · review</text>
+              <text x="180" y="112" text-anchor="middle" class="t">Tools · MCP</text>
+              <text x="180" y="152" text-anchor="middle" class="t">Context · skills</text>
+              <text x="180" y="198" text-anchor="middle" class="t t-in">Agent</text>
+            </svg>
+            <figcaption>Агент працює всередині шарів контексту, можливостей і перевірок. Зовнішній шар — людина.</figcaption>
+          </figure>
+          <div class="principles">
+            <h3>Принципи</h3>
+            <ul class="plain-list">
+              <li><strong>Validation before trust.</strong> Коректність підтверджують build, тести, контракти та gates, а не впевненість відповіді моделі.</li>
+              <li><strong>Фокусований контекст.</strong> Більше контексту — не завжди краще; різні етапи потребують різних даних.</li>
+              <li><strong>Артефакти замість прихованого стану.</strong> Спека, план, тести, evidence — явні інженерні об'єкти.</li>
+              <li><strong>Review agent — pre-filter.</strong> Остаточний gate — людина.</li>
+            </ul>
+          </div>
+        </div>
+        <!-- TODO(content-review): hooks, review agent, validation gates і Harness Engineering взято з внутрішнього course-context.md; у публічному плані їх немає -->
+      </div>
+    </section>
+
+    <!-- PROGRAM -->
+    <section class="section" id="program" aria-labelledby="program-title">
+      <div class="container">
+        <p class="kicker">Програма</p>
+        <h2 id="program-title">Шість сесій: побудувати harness і використати його</h2>
+        <!-- TODO(content-review): назви/теми сесій — з офіційної сторінки; внутрішній опис (course-context §11–12) відрізняється. Див. docs/content-questions.md -->
+
+        <h3 class="phase">Фаза 1 · Build the harness <span class="phase-note">сесії 1–3</span></h3>
+        <ol class="sessions" start="1">
+          <li class="session">
+            <div class="session-meta"><span class="session-n">Сесія 1</span><span class="dur">2 год</span></div>
+            <h4>Onboarding &amp; Agentic SDLC</h4>
+            <p>Як працює agentic development, налаштування Claude Code + IDE, перший запуск системи.</p>
+          </li>
+          <li class="session">
+            <div class="session-meta"><span class="session-n">Сесія 2</span><span class="dur">2 год</span></div>
+            <h4>Skills &amp; Agent Configuration</h4>
+            <p>Що таке skills, як налаштовувати агента, як перевіряти роботу системи.</p>
+          </li>
+          <li class="session">
+            <div class="session-meta"><span class="session-n">Сесія 3</span><span class="dur">2 год</span></div>
+            <h4>MCP Servers &amp; Tools</h4>
+            <p>Як агент взаємодіє з інструментами, підключення MCP-серверів, debugging tool usage.</p>
+          </li>
+        </ol>
+
+        <h3 class="phase">Фаза 2 · Use the harness <span class="phase-note">сесії 4–6</span></h3>
+        <ol class="sessions" start="4">
+          <li class="session">
+            <div class="session-meta"><span class="session-n">Сесія 4</span><span class="dur">2 год</span></div>
+            <h4>From Idea to System</h4>
+            <p>Робота з вимогами, генерація специфікацій (OpenAPI), test-first підхід, генерація backend.</p>
+          </li>
+          <li class="session">
+            <div class="session-meta"><span class="session-n">Сесія 5</span><span class="dur">2 год</span></div>
+            <h4>Validation &amp; Optimization</h4>
+            <p>Тестування результату, debugging agent output, оптимізація витрат, multi-agent orchestration.</p>
+          </li>
+          <li class="session">
+            <div class="session-meta"><span class="session-n">Сесія 6</span><span class="dur">1 год</span></div>
+            <h4>Випуск. Q&amp;A</h4>
+            <p>Підсумки курсу та відповіді на запитання.</p>
+          </li>
+        </ol>
+
+        <div class="project card">
+          <h3>Фінальний проєкт: ваш власний harness</h3>
+          <p>Головний результат — не обсяг згенерованого backend-коду, а <strong>SDLC-обв'язка, якою ви володієте й яку розумієте</strong>: чому кожен етап існує, що саме він обмежує і як ви перевіряєте результат агента. З нею можна братися за подібні проєкти.</p>
+          <h4>З чого складається harness, який ви збираєте</h4>
+          <ul class="plain-list">
+            <li><strong>Project contract</strong> — <code>AGENTS.md</code> з межами, командами та Definition of Done.</li>
+            <li><strong>Skills</strong> для окремих етапів: уточнення вимог, специфікація й OpenAPI, план, тести, перевірка, рев'ю.</li>
+            <li><strong>Workflow</strong> зі стадіями, умовами переходу та точками людського підтвердження.</li>
+            <li><strong>Інструменти й автоматичні перевірки</strong>: MCP, hooks, validation gates.</li>
+            <li><strong>Слід артефактів</strong> у репозиторії: від user story до звітів перевірок і Pull Request.</li>
+          </ul>
+          <figure class="banner">
+            <img src="assets/schema.webp" width="1536" height="1024" loading="lazy" alt="Схема harness: user story, plan, agent, validation і Pull Request всередині harness із AGENTS.md, skills, MCP та hooks, artifacts; перед Pull Request стоїть крок Human approval. Підпис: «Ваш harness. Ваш контроль. Не просто код — процес і докази його роботи.»">
+            <!-- TODO(content-review): підтвердити склад harness і стек фінального проєкту -->
+          </figure>
+          <h4>Portfolio outcome</h4>
+          <p>Репозиторій, у якому видно harness і докази його роботи, та вміння пояснити власні рішення. Це про інженерний підхід, а не про гарантію працевлаштування.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="section section-alt" id="tools" aria-labelledby="tools-title">
+      <div class="container">
+        <p class="kicker">Інструменти та практики</p>
+        <h2 id="tools-title">Конкретні інструменти — щоб зробити принципи практичними</h2>
+        <p class="lead">Головна цінність — не знання одного продукту, а вміння будувати контрольоване середовище, яке переживе зміну моделей і вендорів.</p>
+        <div class="grid-3">
+          <article class="card"><h3><code>Claude Code</code> + IDE</h3><p>Конкретне середовище, в якому виконуються практичні завдання.</p></article>
+          <article class="card"><h3>Skills &amp; конфігурація</h3><p>Налаштування агента під власні задачі та перевірка його роботи.</p></article>
+          <article class="card"><h3>MCP-сервери</h3><p>Контрольований доступ агента до інструментів і діагностика їх використання.</p></article>
+          <article class="card"><h3>OpenAPI</h3><p>Специфікація як контракт між вимогами та реалізацією.</p></article>
+          <article class="card"><h3>Test-first</h3><p>Специфікації й тести — до генерації коду.</p></article>
+          <article class="card"><h3>Артефакти workflow</h3><p>Специфікації, плани та звіти перевірок як частина репозиторію.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMAT -->
+    <section class="section" id="format" aria-labelledby="format-title">
+      <div class="container">
+        <p class="kicker">Формат</p>
+        <h2 id="format-title">Формат, розклад і мова</h2>
+        <div class="grid-2">
+          <div>
+            <ul class="plain-list">
+              <li><strong>Live онлайн-заняття з ментором</strong> в інтенсивному форматі протягом 2 тижнів.</li>
+              <li><strong>Записи</strong> доступні після кожної сесії.</li>
+              <li><strong>Discord:</strong> чат з ментором для запитань після реєстрації.</li>
+              <li><strong>Мова:</strong> українська, матеріали англійською.</li>
+              <li><strong>Сертифікат</strong> міжнародного зразка від ІТ-компанії.<!-- TODO(content-review): умови отримання --></li>
+            </ul>
+          </div>
+          <div class="table-wrap">
+            <table class="schedule">
+              <caption>Розклад сесій (початок 19:00)<!-- TODO(content-review): часовий пояс --></caption>
+              <thead><tr><th scope="col">Дата</th><th scope="col">День</th><th scope="col">Час</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">13.01.2027</th><td>Середа</td><td>19:00–21:00</td></tr>
+                <tr><th scope="row">15.01.2027</th><td>П'ятниця</td><td>19:00–21:00</td></tr>
+                <tr><th scope="row">18.01.2027</th><td>Понеділок</td><td>19:00–21:00</td></tr>
+                <tr><th scope="row">20.01.2027</th><td>Середа</td><td>19:00–21:00</td></tr>
+                <tr><th scope="row">22.01.2027</th><td>П'ятниця</td><td>19:00–21:00</td></tr>
+                <tr><th scope="row">25.01.2027</th><td>Понеділок</td><td>19:00–20:00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENTOR -->
+    <section class="section section-alt" id="mentor" aria-labelledby="mentor-title">
+      <div class="container">
+        <p class="kicker">Ментор</p>
+        <h2 id="mentor-title">Хто веде курс</h2>
+        <article class="mentor card">
+          <div class="avatar"><span aria-hidden="true">OB</span><img src="assets/mentor-oleksandr-butrym.jpg" alt="Oleksandr Butrym, ментор курсу" width="120" height="120" loading="lazy" onerror="this.remove()"></div>
+          <div>
+            <h3>Oleksandr Butrym</h3>
+            <p class="muted">Ментор SoftServe Академії · Україна</p>
+            <p>6+ років професійного досвіду в IT, Oracle Certified Professional: Java SE 21 Developer.</p>
+            <p><strong>Технології:</strong> Java, Kotlin, Python, OOP, Algorithms, HTML/CSS/JS, DB.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="section" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <p class="kicker">Переваги</p>
+        <h2 id="benefits-title">Переваги навчання в SoftServe Академії</h2>
+        <!-- TODO(content-review): частина переваг може бути загальною для Академії -->
+        <ul class="grid-3 benefits">
+          <li class="card"><h3>Розвиток</h3><p>Доступ до додаткових e-курсів.</p></li>
+          <li class="card"><h3>Підтримка</h3><p>Від досвідчених менторів та навчальних ШІ-помічників.</p></li>
+          <li class="card"><h3>Ком'юніті</h3><p>Спільнота однодумців у Discord.</p></li>
+          <li class="card"><h3>Сертифікат</h3><p>Міжнародного зразка від ІТ-компанії.</p></li>
+          <li class="card"><h3>Практика</h3><p>Закріплення теорії через практичні завдання курсу.</p></li>
+          <li class="card"><h3>Мовний апгрейд</h3><p>Безкоштовний розмовний клуб з англійської.</p></li>
+          <li class="card"><h3>ШІ / AI</h3><p>Навчаємо використовувати сучасні ШІ-помічники та інструменти.</p></li>
+          <li class="card"><h3>Soft skills</h3><p>Закриті події з експертами компанії.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- REGISTER -->
+    <section class="section section-dark register" id="register" aria-labelledby="register-title">
+      <div class="container register-inner">
+        <div>
+          <p class="kicker kicker-light">Вартість і реєстрація</p>
+          <h2 id="register-title">9 999 грн</h2>
+          <p class="lead-light">13.01.2027 – 25.01.2027 · 6 live-сесій онлайн · Claude Code / ШІ-сервіси оплачуються окремо.<!-- TODO(content-review): ціна та дати — перевірити перед показом --></p>
+          <p class="lead-light">Реєстрація відбувається на офіційній сторінці SoftServe Академії. Цей прототип не збирає жодних даних.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://career.softserveinc.com/uk-ua/technology/course/backend-development-with-agentic-ai" target="_blank" rel="noopener noreferrer">Переглянути офіційну сторінку курсу<span class="sr-only"> (нова вкладка)</span></a>
+            <!-- TODO(content-review): статус реєстрації неясний; пряме посилання нижче перевірити перед показом -->
+            <a class="btn btn-ghost" href="https://career.softserveinc.com/groups/a3251115-53c4-40fb-8ed4-d3fa8574048d" target="_blank" rel="noopener noreferrer">Перейти до реєстрації<span class="sr-only"> (нова вкладка)</span></a>
+          </div>
+        </div>
+        <ul class="extras">
+          <li>Є можливість додати індивідуальні заняття з ментором — деталі на офіційній сторінці.</li>
+          <li>Є безплатні місця для ветеранів, внутрішньо переміщених осіб та людей із вразливих груп — умови на офіційній сторінці.</li>
+          <li class="small">Послуги надаються ТОВ «СофтСерв Технології», онлайн.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container narrow">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">Часті запитання</h2>
+        <div class="faq">
+          <details>
+            <summary>Це курс про створення AI-агентів?</summary>
+            <p>Ні. Ми не вчимо будувати агентів з нуля. Ми вчимо працювати з уже готовими агентними системами, налаштовувати їх під свої задачі та використовувати для backend-проєктів.</p>
+          </details>
+          <details>
+            <summary>Чи прибирає це інженера з процесу?</summary>
+            <p>Ні. Ви лишаєтеся відповідальним за scope, архітектуру, коректність, безпеку та остаточне рішення. Агент і review agent — помічники, не заміна людського рев'ю.</p>
+          </details>
+          <details>
+            <summary>Для якого рівня курс?</summary>
+            <p>Для backend-розробників (Java / Python / C#) рівня Trainee–Middle, які вже використовують ШІ. Потрібні базові знання REST API, досвід із backend-фреймворком, SQL та ноутбук з IDE. Це не курс для повних початківців.</p>
+          </details>
+          <details>
+            <summary>Чи потрібні платні ШІ-сервіси?</summary>
+            <p>Для частини завдань потрібен доступ до Claude Code / ШІ-сервісів. Вони не входять у вартість курсу.<!-- TODO(content-review): уточнити вимоги до підписки --></p>
+          </details>
+          <details>
+            <summary>Чи будуть записи занять?</summary>
+            <p>Так, записи доступні після кожної сесії. Підтримка — у Discord-чаті з ментором.</p>
+          </details>
+          <details>
+            <summary>Що я отримаю в підсумку?</summary>
+            <p>Фінальний проєкт зосереджений на harness: ви збираєте й розумієте SDLC-обв'язку, у якій агент доставляє user story до reviewable Pull Request. Слід артефактів у репозиторії можна показати як портфоліо. Курс не гарантує працевлаштування.</p>
+          </details>
+          <details>
+            <summary>Скільки це коштує і коли старт?</summary>
+            <p>9 999 грн; курс проходить 13.01.2027 – 25.01.2027. Актуальні дані завжди — на офіційній сторінці.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Unofficial redesign prototype prepared for internal review. Source content: SoftServe Academy.</strong></p>
+      <p>Це не офіційна сторінка SoftServe і не production-версія. Вартість, дати та умови реєстрації слід перевіряти на офіційній сторінці. Прототип не індексується пошуковими системами.</p>
+      <ul class="footer-links">
+        <li><a href="https://career.softserveinc.com/uk-ua/technology/course/backend-development-with-agentic-ai" target="_blank" rel="noopener noreferrer">Офіційна сторінка курсу<span class="sr-only"> (нова вкладка)</span></a></li>
+        <li><a href="https://career.softserveinc.com/en-us/landings/complete-course-enterprise-software-engineer" target="_blank" rel="noopener noreferrer">Референс: ESE landing<span class="sr-only"> (нова вкладка)</span></a></li>
+        <li><a href="https://yurkovskiy.github.io/ESE/ese-course.html" target="_blank" rel="noopener noreferrer">Референс: ESE (неофіційна)<span class="sr-only"> (нова вкладка)</span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a class="sticky-cta btn btn-primary" href="#register">Ціна і реєстрація</a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
